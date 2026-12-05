@@ -1,0 +1,5 @@
+Host Ping Check Results
+-----------------------
+127.0.0.1 is reachable
+8.8.8.8 is reachable
+example.com is reachable
